@@ -1,2 +1,2 @@
 ### Functions
-* [[summarize()]]
+* [[`summarize()`]]
