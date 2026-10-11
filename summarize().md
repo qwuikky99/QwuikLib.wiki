@@ -60,7 +60,7 @@ print(summarize(iterable2, False, True))
 # And even a floating-point number!?
 
 iterable3 = [1, 2, "3.1.1"]
-print(summarize(iterable3))
+print(summarize(iterable3, False, True))
 # Out: 8
 # Well, that decimal is weird, isn't it. That's because it's WRONG! - Which is why that string contributed its length and not its contents.
 ```
