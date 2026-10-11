@@ -1,1 +1,2 @@
-### hello
+### Functions
+* [[summarize()]]
